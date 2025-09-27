@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style & Class Manipulation Example</title>
+  <style>
+    .highlight {
+      color: white;
+      background-color: #ce637a;
+      padding: 5px;
+      border-radius: 5px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .big-text {
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    button {
+      margin: 6px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="title">Interactive Style Manipulation</h1>
+  <p id="paragraph">I decided to complete the Style and Class Manipulation Task because it provided an opportunity to practice modifying elements on a webpage in response to user actions. This exercise taught me how to use JavaScript to interact with the DOM, toggle classes, and enhance the dynamic and interactive nature of a page. I learned that even small changes, such as adding a class, can have a significant impact on the appearance and behavior of a webpage.</p>
+
+  <button id="toggleHighlightBtn">Toggle Highlight</button>
+  <button id="toggleBigTextBtn">Toggle Big Text</button>
+  <button id="hideParagraphBtn">Hide/Show Paragraph</button>
+
+  <script>
+    // Get references to elements
+    const paragraph = document.getElementById('paragraph');
+    const toggleHighlightBtn = document.getElementById('toggleHighlightBtn');
+    const toggleBigTextBtn = document.getElementById('toggleBigTextBtn');
+    const hideParagraphBtn = document.getElementById('hideParagraphBtn');
+
+    // Toggle highlight class
+    toggleHighlightBtn.addEventListener('click', () => {
+      paragraph.classList.toggle('highlight');
+    });
+
+    // Toggle big-text class
+    toggleBigTextBtn.addEventListener('click', () => {
+      paragraph.classList.toggle('big-text');
+    });
+
+    // Hide or show paragraph
+    hideParagraphBtn.addEventListener('click', () => {
+      paragraph.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
